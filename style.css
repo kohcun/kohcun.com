@@ -34,7 +34,7 @@ h1 em,h2 em{font-style:normal}
 .stats span{display:block;margin-top:6px;color:var(--muted);font-size:14px;line-height:1.4}
 .tlabel{text-align:center;color:var(--muted);font-size:14px;margin:44px 0 14px}
 .ticker{overflow:hidden;margin-bottom:8px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
-.ticker div{display:flex;align-items:center;gap:36px;width:max-content;animation:tick 70s linear infinite}
+.ticker div{display:flex;align-items:center;gap:36px;width:max-content;animation:tick 120s linear infinite}
 .ticker img{display:block;filter:grayscale(1);opacity:.65}
 .ticker:hover img{filter:none;opacity:1}
 .ticker:hover div{animation-play-state:paused}
@@ -79,3 +79,4 @@ footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);f
 .awards.three{grid-template-columns:repeat(3,1fr)}.awards.three .ph{height:230px}
 @media (max-width:640px){.awards.three{grid-template-columns:1fr}.awards.three .ph{height:auto}}
 @media (max-width:640px){.awards:not(.three){grid-template-columns:1fr 1fr}.awards:not(.three) figure:has(.plate){grid-column:1/-1}.awards:not(.three) .ph{height:230px}.awards .plate img{height:220px}}
+.ticker span{flex:none;font-weight:700;font-size:19px;letter-spacing:-.02em;color:#8a8a8a;white-space:nowrap}
